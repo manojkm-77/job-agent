@@ -1,0 +1,64 @@
+
+\documentclass[letterpaper,11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{geometry}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{parskip}
+
+\geometry{left=0.6in, right=0.6in, top=0.6in, bottom=0.6in}
+
+\hypersetup{hidelinks}
+
+\titleformat{\section}{\Large\bfseries\scshape\raggedright}{}{0em}{}[\titlerule]
+\titlespacing*{\section}{0pt}{12pt}{8pt}
+
+\newcommand{\resumeItem}[3]{
+  \noindent\textbf{#1} \hfill #2 \\
+  \noindent\footnotesize{#3}
+  \vspace{4pt}
+}
+
+\newcommand{\resumeEducationEntry}[2]{
+  \noindent\textbf{#1} \hfill #2 \\
+  \vspace{4pt}
+}
+
+\newcommand{\resumeProjectHeading}[1]{
+  \noindent\textbf{#1} \\
+  \vspace{2pt}
+}
+
+\begin{document}
+
+\begin{center}
+    {\Huge \textbf{Candidate}} \\
+    \vspace{4pt}
+    {\large Test Resume} \\
+    \vspace{4pt}
+    \small 
+\end{center}
+
+\vspace{8pt}
+
+\section{Summary}
+Experienced developer with Python and FastAPI skills. Skilled in docker.
+
+\section{Experience}
+\resumeItem{Software Engineer}{TechCorp}{2020 - Present}
+  {Built web applications using python and fastapi. Deployed with Docker.}
+
+
+\section{Education}
+
+
+\section{Skills}
+python, docker, fastapi, sql
+
+\section{Projects}
+
+
+\end{document}

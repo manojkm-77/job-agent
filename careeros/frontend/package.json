@@ -1,0 +1,24 @@
+{
+  "name": "careeros-frontend",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@tanstack/react-query": "^5.50.1",
+    "lucide-react": "^0.407.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-router-dom": "^6.24.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.0.0-beta.8",
+    "@vitejs/plugin-react": "^4.3.1",
+    "tailwindcss": "^4.0.0-beta.8",
+    "vite": "^5.3.3"
+  }
+}
